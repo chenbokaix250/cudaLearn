@@ -50,4 +50,4 @@ nvcc -O2 -std=c++17 labs/day01/transpose.cu -o build/transpose
 
 练习：保持逻辑 tile 为 32，尝试把 `blockRows` 从 8 改为 16。先推导线程数、每线程处理的行数和每块共享内存容量，再用相同的矩阵形状实测。也可以比较 4096 与 4097 两种宽度，追踪相邻行起点的对齐变化。
 
-[上一篇](01-thread-indexing.md) · [返回学习目录](../../README.md)
+[上一篇](01-thread-indexing.md) · [返回学习目录](../../README.md) · [下一篇：SIMT 与 warp 活跃掩码](../day02/01-simt-and-warp-masks.md)
