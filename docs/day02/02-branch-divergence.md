@@ -52,4 +52,4 @@ grep -nE 'choosePath|chooseShort|BRA|SEL|CALL' build/divergence.sass
 
 三项正确性检查都应输出 `PASS`。比较两组输入，观察递推轮数增加后，均匀与混合模式的时间差如何变化。可以交换主程序里的测量顺序再执行，检查预热或频率变化是否影响结论。记录架构、步数、平均耗时，以及实际找到的分派指令。
 
-[上一篇：SIMT 与 warp 活跃掩码](01-simt-and-warp-masks.md) · [返回目录](../../README.md)
+[上一篇：SIMT 与 warp 活跃掩码](01-simt-and-warp-masks.md) · [返回目录](../../README.md) · [下一篇：SM 资源、寄存器与 occupancy](../day03/01-sm-resources-and-occupancy.md)
