@@ -48,4 +48,4 @@ grep -nE 'accumulate|FFMA' build/ilp.sass
 
 对比同一次运行里的一链和四链。逐条追踪 `FFMA` 的目标寄存器是否成为下一条 FMA 的输入，并对照程序打印的寄存器数、每 SM 最大驻留 block 数和 GFMA/s。GFMA/s 只统计循环里的融合乘加，一次 FMA 对应两次浮点运算。以 1 个 block 开始可以看到很少的可调度 warp，整卡吞吐对比用更大的 grid。试着把轮数调小再调大，观察启动和尾部合并的开销在总时间里占比如何改变。
 
-[上一篇：SM 资源、寄存器与 occupancy](01-sm-resources-and-occupancy.md) · [返回目录](../../README.md)
+[上一篇：SM 资源、寄存器与 occupancy](01-sm-resources-and-occupancy.md) · [返回目录](../../README.md) · [下一篇：Global memory 对齐、步长与 sector](../day04/01-global-memory-sectors.md)
