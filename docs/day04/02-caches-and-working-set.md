@@ -53,4 +53,4 @@ ncu --section MemoryWorkloadAnalysis --cache-control none ./build/cache_scan 409
 
 程序报告标称 L2 容量、两种模式的平均耗时和逻辑读取吞吐。选取明显小于、接近、大于该设备 L2 的工作集再比较。分析吞吐变化时，结合 L1/L2 命中和 DRAM 读量；逻辑读字节包含缓存重复命中的数据，因此可高于 DRAM 带宽。由于一次预热后才开始计时，这里测量反复访问的表现。极小输入还会减少 grid 的 block 数，应把并行度变化与缓存变化一起考虑。
 
-[上一篇：Global memory 对齐、步长与 sector](01-global-memory-sectors.md) · [返回目录](../../README.md)
+[上一篇：Global memory 对齐、步长与 sector](01-global-memory-sectors.md) · [返回目录](../../README.md) · [下一篇：Shared memory 的 bank 映射与广播](../day05/01-shared-memory-banks.md)
