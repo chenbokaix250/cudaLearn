@@ -50,4 +50,4 @@ grep -nE 'Function|LDL|STL' build/spill_cap32.sass
 
 `indexedArray` 使用运行时动态下标读一个 `volatile` 私有数组。检查它有无 local/stack 空间，并与 spill 计数分别记录。三种 kernel 都以 CPU 参考校验，计时只覆盖重复 launch。
 
-[上一篇：Shared memory 的 bank 映射与广播](01-shared-memory-banks.md) · [返回目录](../../README.md)
+[上一篇：Shared memory 的 bank 映射与广播](01-shared-memory-banks.md) · [返回目录](../../README.md) · [下一篇：Host/device 拷贝与页锁定内存](../day06/01-host-device-copy-and-pinned-memory.md)

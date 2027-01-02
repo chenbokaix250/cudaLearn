@@ -2,7 +2,7 @@
 
 用 30 天、每天两篇文章走完 CUDA 的执行模型、内存系统、并行原语、编译器、运行时和多 GPU。每篇从公开源码的文件和函数入手，先写出正确性条件，再用实验改变一个变量，观察模型能否解释结果。最终目标是独立读懂一个 GPU 算子，写出基线、定位瓶颈，并用数据解释优化收益。
 
-第 1–5 天已发布，提供纯 Python 模拟和对应的 CUDA 实验。下表中的后续主题和实验是课程计划。
+第 1–6 天已发布，提供纯 Python 模拟和对应的 CUDA 实验。下表中的后续主题和实验是课程计划。
 
 ## 开始之前
 
@@ -20,7 +20,7 @@
 | 03 | [SM 资源、寄存器与 occupancy](docs/day03/01-sm-resources-and-occupancy.md) | [延迟隐藏、指令级并行和吞吐](docs/day03/02-latency-hiding-and-ilp.md) | 扫描 block 尺寸和累加器数量，关联资源占用与耗时 |
 | 04 | [Global memory 对齐、步长与 sector](docs/day04/01-global-memory-sectors.md) | [L1、L2 和工作集大小](docs/day04/02-caches-and-working-set.md) | 扫描偏移、步长和工作集，比较有效带宽和计数器 |
 | 05 | [Shared memory 的 bank 映射与广播](docs/day05/01-shared-memory-banks.md) | [寄存器溢出与 local memory](docs/day05/02-register-spilling-and-local-memory.md) | 构造不同 bank 冲突和寄存器压力，查找访存指令 |
-| 06 | Host/device 拷贝、页锁定内存 | 流、事件与拷贝计算重叠 | 比较 pageable 与 pinned buffer，用时间线检查重叠 |
+| 06 | [Host/device 拷贝与页锁定内存](docs/day06/01-host-device-copy-and-pinned-memory.md) | [流、事件与拷贝计算重叠](docs/day06/02-streams-events-and-overlap.md) | 比较 pageable 与 pinned buffer，用时间线检查重叠 |
 | 07 | 统一虚拟寻址与指针属性 | Unified Memory 迁移、预取与建议 | 对比首次访问、重复访问和预取后的耗时 |
 | 08 | Block barrier 与共享数据的可见性 | Warp barrier、shuffle 与参与掩码 | 对边界 tile 做同步检查，用部分 warp 验证交换 |
 | 09 | 原子读改写与竞争 | 内存顺序、作用域和 release/acquire | 对比不同竞争程度，用有界生产者/消费者验证发布 |
